@@ -31,20 +31,19 @@ Private Pages needs GitHub Pro.
 pwsh ./scripts/configure-repo.ps1
 ```
 
-This turns on **GitHub Pages (Actions)** and creates the **Protect main** ruleset:
+This turns on **GitHub Pages (Actions)** and classic **branch protection** on `main`:
 
 - Pull request required
 - Required status check: `Validate site`
-- Force-push / deletion blocked
+- Force-push / deletion blocked (including for admins)
 - Your merge click on the PR is the explicit approval gate
 
 ## 4. Confirm
 
 1. Actions tab: first workflow on `main` should validate and deploy
 2. Settings → Pages: source = GitHub Actions
-3. Settings → Rules → Rulesets: **Protect main** is active
-4. Open the Pages URL from the deploy job summary
-5. Update the Live site URL in `README.md` via a follow-up PR
+3. Settings → Branches: `main` protection rule is active
+4. Open https://narenk9.github.io/ai-workflow-pilot/
 
 ## 5. Mobile dry-run
 

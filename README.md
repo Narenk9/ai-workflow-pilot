@@ -5,11 +5,7 @@ with a live static site on **GitHub Pages**.
 
 ## Live site
 
-After the first successful deploy from `main`, the site is published at:
-
-`https://<your-github-username>.github.io/<repo-name>/`
-
-(Replace placeholders after the repository is created.)
+https://narenk9.github.io/ai-workflow-pilot/
 
 ## Why this repo exists
 
@@ -53,14 +49,14 @@ Workflow: `.github/workflows/pages.yml`
 
 ## Protection model
 
-Repository ruleset on `main` (applied by `scripts/configure-repo.ps1`):
+Branch protection on `main` (applied by `scripts/configure-repo.ps1`):
 
 - Require a pull request before merging
 - Require the **Validate site** status check
-- Block force pushes and deletions
-- Your merge on the PR is the explicit approval gate (solo-friendly; no second reviewer deadlock)
+- Block force pushes and deletions (enforced for admins too)
+- Your merge on the PR is the explicit approval gate (solo-friendly)
 
-See [`SETUP.md`](./SETUP.md) for the one-time GitHub configuration steps.
+See [`SETUP.md`](./SETUP.md) if you recreate the remote.
 
 ## Start work from your phone
 
