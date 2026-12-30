@@ -1,0 +1,11 @@
+---
+description: PR-gated Pages pilot — always follow in-repo agent instructions
+alwaysApply: true
+---
+
+# Agent workflow
+
+Before making changes, read and follow `AGENTS.md` in the repo root.
+Use the pinned skill at `.cursor/skills/pr-gated-pages/SKILL.md` for branch/PR steps.
+
+Never push directly to `main`. Open a PR, wait for CI, and leave merge to the human unless they explicitly ask you to merge after approval.

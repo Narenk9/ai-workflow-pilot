@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a site or workflow problem
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      placeholder: The page should show the brand name above the headline.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      placeholder: Brand name is missing on mobile Safari.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Pages URL on phone
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser / device / Pages URL if relevant
+      placeholder: iPhone + GitHub Mobile / Safari

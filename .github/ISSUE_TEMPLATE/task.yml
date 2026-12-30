@@ -1,0 +1,66 @@
+name: Agent task
+description: Kick off or steer an AI-assisted change (works well from GitHub Mobile)
+title: "[task] "
+labels: ["agent-task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this issue to start or redirect work asynchronously.
+        Keep scope small enough for one PR.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this task is done?
+      placeholder: Update the hero headline to emphasize PR-gated merges.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: In scope
+      description: Files, sections, or behaviors that may change.
+      placeholder: |
+        - index.html headline/lede only
+        - matching copy in README if needed
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What agents must not touch.
+      placeholder: |
+        - Do not change CI or branch protection
+        - Do not redesign the whole page
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - low
+        - normal
+        - high
+      default: 1
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance checks
+      description: Short checklist for PR review (mobile-friendly).
+      placeholder: |
+        - [ ] Copy matches the Goal
+        - [ ] Validate site CI passes
+        - [ ] No unrelated files changed
+    validations:
+      required: true
+  - type: textarea
+    id: steering
+    attributes:
+      label: Steering / constraints
+      description: Tone, brand, tech constraints, or links to prior PRs.
+      placeholder: Keep the teal accent. Prefer one short sentence in the lede.
